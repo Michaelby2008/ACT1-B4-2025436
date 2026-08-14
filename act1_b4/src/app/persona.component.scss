@@ -1,0 +1,19 @@
+.tarjeta-componente {
+  background: #ffffff;
+  padding: 20px;
+  border-left: 5px solid #007bff; /* Detalle estético lateral */
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: left; /* Todo alineado a la izquierda */
+
+  h2 {
+    margin-top: 0;
+    color: #333;
+    font-size: 1.2rem;
+  }
+
+  p {
+    color: #666;
+    margin: 8px 0;
+  }
+}
